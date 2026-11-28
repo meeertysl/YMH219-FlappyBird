@@ -56,8 +56,8 @@ FlappyBird/
 Oyun kuralları (`Game`, `Bird`, `Pipe`) arayüzden bağımsızdır; `GamePanel` yalnızca çizer, `MainForm` zamanlayıcı ve girişi yönetir.
 
 ## Ekran Görüntüleri
-![Oyun ekranı](docs/ekran1.png)
-![Game Over](docs/ekran2.png)
+![Oyun ekranı](FlappyBird/ekran1.png)
+![Game Over](FlappyBird/ekran2.png)
 
 ## Bilinen Sınırlamalar / Geliştirme Notları
 - Oyun hızı zamanlayıcıya bağlı sabit adımlarla ilerler; çok yavaş bilgisayarlarda oyun yavaşlayabilir.
